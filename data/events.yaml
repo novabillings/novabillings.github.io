@@ -32,23 +32,23 @@ special_events:
   #   poster: "/novation.png"
   #   poster_placeholder: false
 
-  - title: "Wet Ink"
-    description: "Wet Ink is a 24-hour play festival.  That is: within 24 hours, plays are cast, written, directed, rehearsed, and ultimately performed."
-    date: "June 26-27, 2026"
-    time: "8:00PM"
-    venue: "NOVA Center for the Performing Arts"
-    ticket_price: "Pay What You Want for Saturday"
-    registration_url: "https://novabillings.ludus.com/show_page.php?show_id=200528347"
-    featured: true
-    poster: "/posters/wet_ink_2026.webp"
-    poster_placeholder: false
-    page_slug: "wet-ink"
+  # - title: "Wet Ink"
+  #   description: "Wet Ink is a 24-hour play festival.  That is: within 24 hours, plays are cast, written, directed, rehearsed, and ultimately performed."
+  #   date: "June 26-27, 2026"
+  #   time: "8:00PM"
+  #   venue: "NOVA Center for the Performing Arts"
+  #   ticket_price: "Pay What You Want for Saturday"
+  #   registration_url: "https://novabillings.ludus.com/show_page.php?show_id=200528347"
+  #   featured: true
+  #   poster: "/posters/wet_ink_2026.webp"
+  #   poster_placeholder: false
+  #   page_slug: "wet-ink"
 
  
 
 #  - title: "For the Love of the Arts"
 #    description: "A romantic Valentine's Day celebration featuring intimate performances, wine and desserts, and special surprises for couples. The perfect date night supporting the arts!"
-#    date: "February 14, 2026"
+#    date: "February 14, 2027"
 #    time: "6:30 PM"
 #    venue: "NOVA Center for the Performing Arts"
 #    ticket_price: "$25 per person"
@@ -58,13 +58,13 @@ special_events:
 #    poster_placeholder: false
 
 recurring_events:
-  # - title: "Youth Improv Show!"
-  #   description: "Picture this: a stage full of fearless young performers with zero script, zero plan, and 100% pure creativity. These kids are making up entire scenes, characters, and stories on the spot – and they're absolutely crushing it. Limited seats. Unlimited laughs. Don't miss it!"
-  #   recurrence: "First Friday of Each Month (During the School Year)"
-  #   time: "7:30 PM"
-  #   venue: "NOVA Center for the Performing Arts"
-  #   ticket_price: "$12 at the Door"
-  #   contact_email: "youth@novabillings.org"
+  - title: "Youth Improv Show!"
+    description: "Picture this: a stage full of fearless young performers with zero script, zero plan, and 100% pure creativity. These kids are making up entire scenes, characters, and stories on the spot – and they're absolutely crushing it. Limited seats. Unlimited laughs. Don't miss it!"
+    recurrence: "First Friday of Each Month (During the School Year)"
+    time: "7:30 PM"
+    venue: "NOVA Center for the Performing Arts"
+    ticket_price: "$12 at the Door"
+    contact_email: "youth@novabillings.org"
     
   - title: "Reader's Theatre"
     description: "Experience the joy of live storytelling! Join us for readings of plays, scripts, and dramatic literature. Participate in bringing words to life. A casual, intimate way to enjoy theatre."
@@ -73,6 +73,14 @@ recurring_events:
     venue: "NOVA Center for the Performing Arts"
     ticket_price: "Free - Donations Welcome"
     contact_email: "producer@novabillings.org"
+
+  - title: "Adult Improv Club"
+    description: "Our adult improv club is open for anyone over the age of 18 who is interested in the art of improv comedy! The club will meet the third Wednesday of every month starting December 16th. Come as you are! "
+    recurrence: "Third Wednesday of Each Month"
+    time: "5:00 PM - 6:30 PM"
+    venue: "NOVA Center for the Performing Arts"
+    ticket_price: "Free - Donations Welcome"
+    contact_email: "youth@novabillings.org"
 
   # - title: "Cabaret Club"
   #   description: "Local performers showcase their talents in this monthly meetup. Cabaret Club is a great path to performance!"

@@ -17,7 +17,7 @@ upcoming:
     director: "Cora Brink"
     description: "Accusations, mistaken identities and romances run wild in this traditional, laugh-out-loud farce. Two nuns at the Sisters of Perpetual Sewing have been secretly making wine to keep the convent’s doors open, but Paul and Sally, reporters and former fiancés, are hot on their trail. They go undercover as a nun and priest, but their presence, combined with the addition of a new nun, spurs paranoia throughout the convent that spies have been sent from Rome to shut them down. Wine and secrets are inevitably spilled as everyone tries to preserve the convent and reconnect with lost loves."
     dates: "January 22-31, 2027"
-    venue: "NOVA Black Box"
+    venue: "NOVA Main Stage"
     poster: "/posters/2027_drinking_habits.webp"
     poster_placeholder: false
     tickets_url: "https://novabillings.ludus.com/200535226"
@@ -29,6 +29,7 @@ upcoming:
     dates: "February 19-28, 2027"
     venue: "NOVA Main Stage"
     poster: "/posters/2027_thumbelina.webp"
+    audition_date: "December 20th & 21st @ 6PM"
     poster_placeholder: false
     tickets_url: "https://novabillings.ludus.com/200535227"
 
@@ -38,6 +39,7 @@ upcoming:
     description: "William Shakespeare’s The Tempest tells the story of Prospero, a powerful magician and the rightful Duke of Milan, who lives on a mysterious island with his daughter Miranda. With the help of the airy spirit Ariel, Prospero conjures a storm to shipwreck his enemies on the island. As princes and nobles wander the strange place, monsters and clowns plot silly schemes, a prince and a young woman fall in love, and magic leads not to revenge - but to forgiveness."
     dates: "March 12-21, 2027"
     venue: "NOVA Main Stage"
+    audition_date: "January 10th @ 5PM"
     poster: "/posters/2027_the_tempest.webp"
     poster_placeholder: false
     tickets_url: "https://novabillings.ludus.com/200535233"
