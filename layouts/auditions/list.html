@@ -42,7 +42,7 @@
 </section>
 
 <!-- Upcoming Auditions -->
-{{ with .Site.Data.shows.upcoming }}
+{{ with hugo.Data.shows.upcoming }}
 {{ $hasAuditions := false }}
 {{ range . }}
   {{ if .audition_date }}

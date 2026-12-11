@@ -19,7 +19,7 @@
 
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-      {{ range $index, $member := .Site.Data.board.members }}
+      {{ range $index, $member := hugo.Data.board.members }}
       <div class="bg-gray-50 rounded-lg shadow-lg p-6">
         <!-- Headshot -->
         {{ if .headshot_placeholder }}

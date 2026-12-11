@@ -9,7 +9,7 @@
 </section>
 
 <!-- Current Shows -->
-{{ with .Site.Data.shows.current }}
+{{ with hugo.Data.shows.current }}
 <section class="py-16 bg-white">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <h2 class="section-title text-center mb-12">Now Showing</h2>
@@ -70,7 +70,7 @@
 {{ end }}
 
 <!-- Upcoming Shows -->
-{{ with .Site.Data.shows.upcoming }}
+{{ with hugo.Data.shows.upcoming }}
 <section class="py-16 bg-gray-50">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <h2 class="section-title text-center mb-12">Upcoming This Season</h2>
@@ -155,7 +155,7 @@
 </section>
 
 <!-- Cast & Crew Modals -->
-{{ with .Site.Data.shows.current }}
+{{ with hugo.Data.shows.current }}
   {{ range . }}
     {{ if or .cast .crew }}
     <div id="cast-modal-{{ .title | urlize }}" class="fixed inset-0 bg-black bg-opacity-50 hidden z-50 flex items-center justify-center p-4" onclick="closeModalOnBackdrop(event, '{{ .title | urlize }}')">
@@ -267,7 +267,7 @@
   {{ end }}
 {{ end }}
 
-{{ with .Site.Data.shows.upcoming }}
+{{ with hugo.Data.shows.upcoming }}
   {{ range . }}
     {{ if or .cast .crew }}
     <div id="cast-modal-{{ .title | urlize }}" class="fixed inset-0 bg-black bg-opacity-50 hidden z-50 flex items-center justify-center p-4" onclick="closeModalOnBackdrop(event, '{{ .title | urlize }}')">

@@ -21,7 +21,7 @@
 </section>
 
 <!-- Special Events -->
-{{ with .Site.Data.events.special_events }}
+{{ with hugo.Data.events.special_events }}
 <section class="py-16 bg-gray-50">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <h2 class="section-title text-center mb-12">Special Events</h2>
@@ -108,7 +108,7 @@
 {{ end }}
 
 <!-- Recurring Monthly Events -->
-{{ with .Site.Data.events.recurring_events }}
+{{ with hugo.Data.events.recurring_events }}
 <section class="py-16 bg-white">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <h2 class="section-title text-center mb-12">Monthly Events</h2>

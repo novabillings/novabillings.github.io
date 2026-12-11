@@ -1,7 +1,7 @@
 {{ define "main" }}
 
 {{ $seasonId := .Params.season_id }}
-{{ $seasonData := index .Site.Data.seasons $seasonId }}
+{{ $seasonData := index hugo.Data.seasons $seasonId }}
 
 <!-- Page Header -->
 <section class="bg-gradient-to-r from-theatre-purple to-purple-800 text-white py-16">

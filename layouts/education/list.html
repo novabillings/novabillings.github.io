@@ -29,7 +29,7 @@
 </section>
 
 <!-- Current Classes -->
-{{ $classesData := .Site.Data.classes }}
+{{ $classesData := hugo.Data.classes }}
 {{ if $classesData }}
   {{ range $fileName, $fileData := $classesData }}
     {{ if $fileData.classes }}
