@@ -5,6 +5,14 @@ on:
   push:
     branches: ["main"]
 
+  # Validate dependency updates before they reach the deployment branch.
+  pull_request:
+    branches: ["main"]
+
+  # Detect newly published advisories even when no commits are pushed.
+  schedule:
+    - cron: '17 7 * * 1'
+
   # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
 
@@ -14,7 +22,7 @@ permissions:
 # Allow only one concurrent deployment, skipping runs queued between the run in-progress and latest queued.
 # However, do NOT cancel in-progress runs as we want to allow these production deployments to complete.
 concurrency:
-  group: "pages"
+  group: pages-${{ github.event_name == 'pull_request' && github.ref || 'production' }}
   cancel-in-progress: false
 
 # Default to bash
@@ -50,6 +58,7 @@ jobs:
           tar -xzf "$RUNNER_TEMP/hugo.tar.gz" -C "$RUNNER_TEMP/hugo-bin" hugo
           printf '%s\n' "$RUNNER_TEMP/hugo-bin" >> "$GITHUB_PATH"
       - name: Setup Pages
+        if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
         id: pages
         uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
       - name: Install Node.js dependencies
@@ -65,12 +74,14 @@ jobs:
             --minify \
             --baseURL "https://novabillings.github.io/"
       - name: Upload artifact
+        if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
         uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
           path: ./public
 
   # Deployment job
   deploy:
+    if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
     permissions:
       pages: write
       id-token: write
