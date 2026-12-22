@@ -39,3 +39,13 @@ shows:
     poster: "/posters/2026_hms_pinafore.webp"
     poster_placeholder: false
     tickets_url: "https://novabillings.ludus.com/200535163"
+
+  - title: "Mrs. Dickens & A Christmas Carol"
+    playwright: "Charles Dickens, Adapted by Precious McKenzie"
+    director: "Steve Zediker"
+    description: "Mrs. Dickens and A Christmas Carol is a play set in Victorian London. It follows the lives of Charles and Catherine Dickens and the making of Dickens's famous Christmas Carol. The play weaves actual events from the Dickens' private lives around the Christmas Carol. It is a ghost story that deals with themes of love, loss, regret, and the choices that we make."
+    dates: "December 10-20, 2026"
+    venue: "NOVA Main Stage"
+    poster: "/posters/2026_mrs_dickens_and_a_christmas_carol.webp"
+    poster_placeholder: false
+    tickets_url: "https://novabillings.ludus.com/200535225"
